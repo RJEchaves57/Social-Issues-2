@@ -1,0 +1,202 @@
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:200px;
+    padding: 72px 20px;
+}
+
+.content .content-left{
+    display: block;
+    width: 100%;
+}
+
+.content .content-left .info{
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.content .content-left .info h2{ 
+    font-size: 60px;
+    font-family: sans-serif;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+.content .content-left .info p{ 
+    font-size: 23px;
+    line-height: 2pc;
+    font-family: sans-serif;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+.content .content-right{
+    display: block;
+    width: 500px;
+}
+
+.content .content-right img{
+    width: 450px;
+    height: 450px;
+    user-select: none;
+    border-radius: 50%;
+    animation: rotate 10s linear infinite;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+#menu{
+     display: flex;
+     padding: 72px 24px;
+}
+   
+.menu-container h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.menu-container p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+
+}
+
+.bestsellers h1{
+font-family: Arial, Helvetica, sans-serif;
+ font-size: 30px;
+ font-weight: bold;
+}
+
+.category{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 72px;
+}
+
+.category h1{
+    padding:0 23px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.category .list-items{
+    width: 100%;
+    margin-top: 50px;
+    min-height: fit-content;
+}
+
+.category .list-items h3{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: sans-serif;
+    margin-bottom: 200px;
+}
+
+.category .list-items .card-list{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 160px;
+}
+
+
+.category .card-list .card{
+    width: 200px;
+    height: auto;
+    display: block;
+    padding: 10px;
+    border-radius:  10px;
+    position: relative;
+    background: #ffff;
+    border:  1px solid rgb(214, 211, 211);
+    box-shadow: 0 0 10px hsl(51, 97%, 46%);
+}
+
+
+
+.category .card-list .card img{
+    width: 150px;
+    height: 150px;
+    bottom: 120px; 
+    left: 30px;
+    object-fit: cover;
+    object-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    box-shadow  : 0 20px 20px hsl(51, 97%, 46%);
+    border-radius: 50%;
+
+
+}
+
+.category .card-list .card .thumbnail{ 
+    transition: transform .2s;
+    margin: 1 auto;
+} 
+    
+.category .card-list .card .thumbnail:hover { 
+    transform: scale(1.2);
+    z-index: 2; 
+}
+
+.category .card-list .card .food-title{
+    padding:  40px 0 10px;
+}
+
+.category .card-list .card .food-title h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: sans-serif
+}
+
+.category .card .dsec-food{
+    font-size:  13px;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 20px;
+    font-family: sans-serif;
+}
+
+.category .card .price{
+    display:  flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.category .card .price span{
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.category .card .price span .plus-icon{
+    color: #EFBF04;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    border-radius: 20px;
+    background-color: #EFBF04;
+}
